@@ -1,2 +1,0 @@
-- https://www.snowflake.com/en/blog/engineering/arctic-extract-vision-language-document-ai/
-- https://www.snowflake.com/en/blog/engineering/arctic-extract-document-understanding/
